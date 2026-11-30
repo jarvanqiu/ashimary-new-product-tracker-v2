@@ -8,8 +8,12 @@
   "new_repository": "https://github.com/jarvanqiu/ashimary-new-product-tracker-v2",
   "scope": "Exclusive lifecycle analysis only; no database or other UI changes",
   "tests": 34,
-  "status": "deployed_pending_authenticated_ui_validation",
+  "status": "deployed_validated",
   "deployed_code_commit": "8e800c3a07299bb3d246627c9c03739f9cadc9c5",
   "cloudflare_version": "9a02c7e8",
-  "deployment_observed_at": "2026-11-30T16:18:40+08:00"
+  "deployment_observed_at": "2026-11-30T16:18:40+08:00",
+  "authenticated_validation_at": "2026-11-30T16:29:38+08:00",
+  "validated_as_of": "2026-11-29",
+  "validated_tracking_batches": 67,
+  "validated_unique_batches": 67
 }
