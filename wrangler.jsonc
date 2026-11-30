@@ -1,0 +1,10 @@
+{
+  "name": "ashimary-new-products",
+  "main": "dist/worker.js",
+  "compatibility_date": "2026-11-28",
+  "account_id": "f609433965341265a1faf32fda190938",
+  "workers_dev": true,
+  "d1_databases": [
+    {"binding": "DB", "database_name": "ashimary-new-products-db", "database_id": "2d157682-170a-401c-8475-b5149e74eb57"}
+  ]
+}
